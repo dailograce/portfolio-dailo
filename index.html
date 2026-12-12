@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grace V. Dailo | Web Developer and UX/UI Designer</title>
+  <meta name="description" content="Portfolio of Grace V. Dailo, a BS Information Technology student at Caraga State University. Web developer, AI-assisted developer, and UX/UI designer.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Georgia,serif' fill='%23fff' text-anchor='middle'%3EGD%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    /* Apply saved theme before paint to avoid a flash */
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Grace V. Dailo, home">Grace Dailo</a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-5.4-5.4c0-1.81.89-3.42 2.26-4.4A9.1 9.1 0 0 0 12 3z"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HOME -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-role">Web Developer &nbsp;/&nbsp; AI-Assisted Developer &nbsp;/&nbsp; UX/UI Designer</p>
+          <h1 id="hero-title">Grace V. Dailo</h1>
+          <p class="hero-lead">I design and build clear, responsive web applications, and use AI-assisted workflows to turn ideas into working software faster.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="assets/cv/Grace_Dailo_CV.pdf" download="Grace_Dailo_CV.pdf" id="download-cv">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42L11 12.59V4a1 1 0 0 1 1-1zM5 19a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1z"/></svg>
+              Download CV
+            </a>
+            <a class="btn btn-outline" href="#projects">View projects</a>
+          </div>
+          <p class="hero-meta">BS Information Technology, Caraga State University<br>Butuan City, Philippines</p>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/images/grace-dailo.jpg" alt="Portrait of Grace V. Dailo" width="760" height="705" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container split">
+        <h2 id="about-title">About</h2>
+        <div class="prose">
+          <p>I am a BS Information Technology student at Caraga State University who enjoys turning ideas into clean, usable web applications. I work across the stack, from designing interfaces in the browser to building the APIs and databases behind them.</p>
+          <p>I use AI-assisted tools such as Claude Code, together with careful prompt engineering, to move faster while still reading, testing, and understanding every line that ships. For me, good software is readable, accessible, and easy for people to use.</p>
+          <p>My IT foundation is practical as well. I am comfortable with networking, hardware and operating systems, system integration, and technical troubleshooting, which helps me build things that work in the real world and not only in a demo.</p>
+          <dl class="facts">
+            <div><dt>Education</dt><dd>BS Information Technology, Caraga State University</dd></div>
+            <div><dt>Focus</dt><dd>Web development, UX/UI design, AI-assisted development</dd></div>
+            <div><dt>Location</dt><dd>Butuan City, Philippines</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container split">
+        <h2 id="experience-title">Experience</h2>
+        <ol class="timeline">
+          <li>
+            <div class="tl-head">
+              <h3>Independent Web Developer</h3>
+              <span class="tl-date">2025 to Present</span>
+            </div>
+            <p class="tl-org">Personal and academic projects</p>
+            <ul>
+              <li>Design and build responsive websites and web apps using JavaScript, TypeScript, Vue, React with Vite, and Tailwind CSS.</li>
+              <li>Develop backend services with Node.js, Python, and PostgreSQL, and manage code with Git and GitHub.</li>
+              <li>Automate checks and builds with GitHub Actions and explore cloud hosting on AWS.</li>
+            </ul>
+          </li>
+          <li>
+            <div class="tl-head">
+              <h3>UX/UI Designer and AI-Assisted Developer</h3>
+              <span class="tl-date">2024 to Present</span>
+            </div>
+            <p class="tl-org">Coursework and team projects, Caraga State University</p>
+            <ul>
+              <li>Plan layouts and user flows, then turn them into clean, accessible interfaces.</li>
+              <li>Use Claude Code and prompt engineering to prototype features, review code, and speed up debugging.</li>
+              <li>Work with classmates on system integration tasks, communicating progress and managing deadlines.</li>
+            </ul>
+          </li>
+          <li>
+            <div class="tl-head">
+              <h3>Technical Support and Troubleshooting</h3>
+              <span class="tl-date">2024 to Present</span>
+            </div>
+            <p class="tl-org">Campus and community IT support</p>
+            <ul>
+              <li>Diagnose and resolve hardware, operating system, software, and network issues.</li>
+              <li>Prepare documents, spreadsheets, and presentations in Word, Excel, and PowerPoint for school and community use.</li>
+              <li>Explain technical problems and fixes in plain language to non-technical users.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container split">
+        <h2 id="skills-title">Skills</h2>
+        <div class="skills-wrap">
+
+          <div class="tabs" role="tablist" aria-label="Skill categories">
+            <button class="tab is-active" role="tab" id="tab-technical" aria-selected="true" aria-controls="panel-technical" type="button">Technical</button>
+            <button class="tab" role="tab" id="tab-stack" aria-selected="false" aria-controls="panel-stack" type="button" tabindex="-1">Tech stack</button>
+            <button class="tab" role="tab" id="tab-soft" aria-selected="false" aria-controls="panel-soft" type="button" tabindex="-1">Soft skills</button>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-technical" aria-labelledby="tab-technical">
+            <ul class="chips">
+              <li>Programming and scripting</li>
+              <li>Web development</li>
+              <li>Database and data handling</li>
+              <li>Networking</li>
+              <li>Hardware and OS know-how</li>
+              <li>Cybersecurity basics</li>
+              <li>Cloud services</li>
+              <li>System integration</li>
+              <li>Office and productivity tools (Word, Excel, PowerPoint)</li>
+              <li>Technical support and troubleshooting</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-stack" aria-labelledby="tab-stack" hidden>
+            <dl class="stack">
+              <div><dt>Frontend</dt><dd>JavaScript, TypeScript, Vue, React + Vite, Tailwind CSS</dd></div>
+              <div><dt>Backend</dt><dd>Node.js, Python, PostgreSQL</dd></div>
+              <div><dt>AI-assisted development</dt><dd>Claude Code, Prompt Engineering</dd></div>
+              <div><dt>DevOps and Cloud</dt><dd>GitHub Actions, AWS</dd></div>
+            </dl>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-soft" aria-labelledby="tab-soft" hidden>
+            <ul class="chips">
+              <li>Typing speed: 110 WPM</li>
+              <li>Problem-solving and critical thinking</li>
+              <li>Communication</li>
+              <li>Teamwork</li>
+              <li>Time management and adaptability</li>
+              <li>Willingness to keep learning</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container split">
+        <h2 id="projects-title">Projects</h2>
+        <div>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" type="button" data-filter="vue" aria-pressed="false">Vue + TypeScript</button>
+            <button class="filter" type="button" data-filter="web" aria-pressed="false">HTML, CSS, JS</button>
+            <button class="filter" type="button" data-filter="python" aria-pressed="false">Python</button>
+          </div>
+          <ul class="project-list" id="project-list" aria-live="polite"></ul>
+          <p class="note">Source code for each project is hosted on GitHub. <a href="https://github.com/dailograce?tab=repositories" target="_blank" rel="noopener">Browse all repositories</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section" id="certifications" aria-labelledby="cert-title">
+      <div class="container split">
+        <h2 id="cert-title">Certifications</h2>
+        <ul class="cert-grid">
+          <li>
+            <button class="cert" type="button" data-src="assets/certificates/sololearn-html.jpg" data-title="Introduction to HTML">
+              <img src="assets/certificates/sololearn-html.jpg" alt="SoloLearn certificate: Introduction to HTML" loading="lazy" width="1400" height="988">
+              <span class="cert-title">Introduction to HTML</span>
+              <span class="cert-meta">SoloLearn, issued 29 September 2026</span>
+            </button>
+          </li>
+          <li>
+            <button class="cert" type="button" data-src="assets/certificates/sololearn-css.jpg" data-title="Introduction to CSS">
+              <img src="assets/certificates/sololearn-css.jpg" alt="SoloLearn certificate: Introduction to CSS" loading="lazy" width="1400" height="988">
+              <span class="cert-title">Introduction to CSS</span>
+              <span class="cert-meta">SoloLearn, issued 3 October 2026</span>
+            </button>
+          </li>
+          <li>
+            <button class="cert" type="button" data-src="assets/certificates/sololearn-javascript.jpg" data-title="Introduction to JavaScript">
+              <img src="assets/certificates/sololearn-javascript.jpg" alt="SoloLearn certificate: Introduction to JavaScript" loading="lazy" width="1400" height="988">
+              <span class="cert-title">Introduction to JavaScript</span>
+              <span class="cert-meta">SoloLearn, issued 10 October 2026</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container split">
+        <h2 id="contact-title">Contact</h2>
+        <div class="contact-grid">
+          <div>
+            <p class="prose-lead">I am open to internships, collaborations, and web development projects. Send a message and I will reply as soon as I can.</p>
+            <dl class="contact-list">
+              <div><dt>Email</dt><dd><a href="mailto:gracedailo2006@gmail.com">gracedailo2006@gmail.com</a></dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+639851988060">0985 198 8060</a></dd></div>
+              <div><dt>GitHub</dt><dd><a href="https://github.com/dailograce" target="_blank" rel="noopener">github.com/dailograce</a></dd></div>
+              <div><dt>Address</dt><dd>P3A-1 Ochoa Ext., Holy Redeemer, Butuan City</dd></div>
+            </dl>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+              <p class="error" id="name-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+              <p class="error" id="email-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+              <p class="error" id="message-error" role="alert"></p>
+            </div>
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Grace V. Dailo. All rights reserved.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Certificate viewer -->
+  <dialog class="lightbox" id="lightbox" aria-label="Certificate preview">
+    <form method="dialog"><button class="lightbox-close" aria-label="Close preview">Close</button></form>
+    <img id="lightbox-img" src="" alt="">
+    <p id="lightbox-caption"></p>
+  </dialog>
+
+  <script src="main.js"></script>
+</body>
+</html>
