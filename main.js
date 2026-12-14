@@ -32,7 +32,7 @@
     },
     {
       title: "Motion-Triggered Security Camera",
-      description: "A webcam and video security monitor built with Python and classical OpenCV. It learns the background of a scene, detects anything that moves, and uses Haar cascades to decide whether the object is a person or generic motion. Each object is tracked with an ID, and every alert saves a snapshot and a CSV log entry.",
+      description: "A webcam and video security monitor built with Python and classical OpenCV. It learns the background of a scene, detects anything that moves, and uses Haar cascades to decide whether the object is a person or generic motion.",
       category: "python",
       tags: ["Python", "OpenCV", "Haar Cascades"],
       url: GITHUB + "/motion-triggered-security-camera"
