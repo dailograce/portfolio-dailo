@@ -27,6 +27,7 @@ npx serve .
 
 ## Deploy
 Hosted on Vercel. 
+Vercel link: https://portfolio-dailo.vercel.app/
 
 ## Author
 Grace V. Dailo, BS Information Technology, Caraga State University
